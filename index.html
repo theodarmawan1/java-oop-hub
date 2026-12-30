@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaOOP Hub — Panduan Interaktif Java & Object-Oriented Programming</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menuToggle" class="icon-btn mobile-only" aria-label="Buka navigasi">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <a href="#overview" id="brandHome" class="brand">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="6" fill="url(#javaGrad)"/>
+            <path d="M8.5 16.5C10.5 17.3 13.8 17.3 15.8 16.2M9.5 13.8C11.2 14.3 13.3 14.3 14.8 13.6M11.8 6.5C12.7 7.8 10.6 9 11.7 10.5M14.1 7.2C14.7 8.1 13.3 9 14.1 10.1" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="javaGrad" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3B82F6"/>
+                <stop offset="1" stop-color="#F97316"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">JavaOOP<span class="brand-accent">Hub</span></span>
+        <span class="brand-badge">14 Sesi</span>
+      </a>
+    </div>
+
+    <div class="topbar-center">
+      <div class="search-box">
+        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="searchInput" type="text" placeholder="Cari materi, sintaks, atau konsep OOP... (Ctrl+K)" autocomplete="off" />
+        <kbd class="search-kbd">Ctrl K</kbd>
+        <div id="searchResults" class="search-results hidden"></div>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="progress-pill" title="Progres belajar kamu">
+        <span id="progressText">0 / 14 Sesi</span>
+        <div class="progress-mini-bar"><div id="progressMiniFill" class="progress-mini-fill"></div></div>
+      </div>
+      <button id="themeToggle" class="icon-btn" aria-label="Ganti tema Dark/Light" title="Ganti tema Dark/Light">
+        <svg id="sunIcon" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div id="sidebarOverlay" class="sidebar-overlay hidden"></div>
+
+  <!-- Main Shell -->
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <a href="#overview" class="nav-overview-btn" id="navOverview">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          <span>Roadmap & Ringkasan</span>
+        </a>
+      </div>
+      <nav id="sidebarNav" class="sidebar-nav" aria-label="Daftar Sesi"></nav>
+      <div class="sidebar-footer">
+        <p>Referensi: Daniel Liang, <em>Intro to Java Programming & Data Structures</em> (13th Ed.)</p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main id="mainContent" class="main-content" tabindex="-1">
+      <!-- Rendered dynamically by app.js -->
+    </main>
+
+    <!-- Right Table of Contents -->
+    <aside id="tocSidebar" class="toc-sidebar">
+      <div class="toc-sticky">
+        <div class="toc-title">Di Halaman Ini</div>
+        <ul id="tocList" class="toc-list"></ul>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Session Data Modules -->
+  <script src="data/sessions-1-4.js"></script>
+  <script src="data/sessions-5-7.js"></script>
+  <script src="data/sessions-8-11.js"></script>
+  <script src="data/sessions-12-14.js"></script>
+  <!-- App Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
